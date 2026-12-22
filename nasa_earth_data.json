@@ -155855,7 +155855,7 @@
                 "Unit": "Kilometers"
             }
         ],
-        "start-time": "2026-05-07T00:00:00.000Z",
+        "start-time": "2026-05-17T00:00:00.000Z",
         "end-time": "",
         "Creator": "",
         "Publisher": "NASA National Snow and Ice Data Center Distributed Active Archive Center",
@@ -175355,7 +175355,9 @@
         "DOI": "10.5067/XNO2FZBJA551",
         "concept-id": "C4114295863-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/SBUV/BUVN04L2.8.7/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -246778,7 +246780,9 @@
         "DOI": "10.5067/UWL1Q909EOZ8",
         "concept-id": "C4293822248-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/ECOSTRESS/ECOCO3.2.0/"
+        ],
         "bbox-crs": "GEODETIC",
         "bbox": [
             -180,
@@ -414323,7 +414327,9 @@
         "DOI": "10.5067/MEASURES/MERRA2_AIRS_AQUA",
         "concept-id": "C2028553203-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/MERRA2_OBS/M2_AIRS_AQUA.1/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -431439,7 +431445,9 @@
         "DOI": "10.5067/Aura/MLS/DATA2617",
         "concept-id": "C3127198369-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/Aura_MLS_Level2/ML2OH.006/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -509449,7 +509457,9 @@
         "DOI": "10.5067/FY448JEGNJBK",
         "concept-id": "C4279454769-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/OCO2_DATA/OCO2_L2_Lite_SIF.11.4r/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -510123,7 +510133,9 @@
         "DOI": "",
         "concept-id": "C4419327185-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/OCO3_DATA/OCO3_L2_Fwd_SIF.11.4/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -510225,7 +510237,9 @@
         "DOI": "10.5067/BOAS71QCXZHD",
         "concept-id": "C4419329943-GES_DISC",
         "provider-id": "GES_DISC",
-        "s3-links": "",
+        "s3-links": [
+            "s3://gesdisc-cumulus-prod-protected/OCO3_DATA/OCO3_L2_Lite_SIF.11.4r/"
+        ],
         "bbox-crs": "CARTESIAN",
         "bbox": [
             -180,
@@ -564175,7 +564189,7 @@
         ],
         "horizontal_res": "",
         "start-time": "2015-02-12T16:02:58.000Z",
-        "end-time": "2026-12-20T23:26:56.000Z",
+        "end-time": "2026-12-21T22:25:25.000Z",
         "Creator": "",
         "Publisher": "",
         "ReleaseDate": "",
@@ -564247,7 +564261,7 @@
         ],
         "horizontal_res": "",
         "start-time": "2015-02-12T16:02:58.000Z",
-        "end-time": "2026-12-20T23:26:56.000Z",
+        "end-time": "2026-12-21T22:25:25.000Z",
         "Creator": "",
         "Publisher": "",
         "ReleaseDate": "",
@@ -564319,7 +564333,7 @@
         ],
         "horizontal_res": "",
         "start-time": "2015-02-12T16:02:58.000Z",
-        "end-time": "2026-12-20T23:26:56.000Z",
+        "end-time": "2026-12-21T22:25:25.000Z",
         "Creator": "",
         "Publisher": "",
         "ReleaseDate": "",
@@ -657384,7 +657398,7 @@
     },
     {
         "ShortName": "VNP19A2",
-        "EntryTitle": "VIIRS/NPP Land Aerosol Optical Thickness L2G Daily Global 1km SIN Grid V002",
+        "EntryTitle": "VIIRS/NPP Land Aerosol Optical Depth Daily L2G Global 750m RSIN Grid V002",
         "DOI": "10.5067/VIIRS/VNP19A2.002",
         "concept-id": "C2872634741-LPCLOUD",
         "provider-id": "LPCLOUD",
